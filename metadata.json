@@ -1,0 +1,5 @@
+{
+  "name": "Wanderlust AI Planner",
+  "description": "An intelligent travel itinerary generator powered by Gemini 2.5 Flash using Google Maps and Search grounding for real-time accuracy.",
+  "requestFramePermissions": []
+}
